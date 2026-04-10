@@ -1,0 +1,25 @@
+.container{
+    background-color: #ffe0e6;
+    width: 60%;
+    padding: 20px;
+    border-radius: 15px;
+    color: #3b0c67;
+    border: 4px dotted;
+}
+.btn-light{
+    background-color: rgb(59, 12, 103) ;
+    color: #fff7f9;
+}
+
+#enter{
+    border-radius: 20px;
+    color: #2a074a;
+    border: groove #3b0c67;
+    text-align: center;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient( rgb(59, 12, 103), #ffd8e2, rgb(59, 12, 103), #ffd8e2, rgb(59, 12, 103), #ffd8e2, rgb(59, 12, 103), #ffd8e2);
+}
